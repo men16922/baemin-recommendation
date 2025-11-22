@@ -1,0 +1,68 @@
+# -----------------------------
+# Python & Virtual Environment
+# -----------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.pyc
+*.env
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+env/
+.virtualenv/
+.venv/
+
+# -----------------------------
+# Environment Variables
+# -----------------------------
+.env
+.env.*
+*.key
+*.secret
+
+# -----------------------------
+# FastAPI / Uvicorn
+# -----------------------------
+*.log
+logs/
+*.pid
+
+# -----------------------------
+# OS / Editor / IDE Files
+# -----------------------------
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# VSCode
+.vscode/
+.history/
+
+# PyCharm / JetBrains
+.idea/
+*.iml
+
+# -----------------------------
+# Cache / Temp Files
+# -----------------------------
+.cache/
+.tmp/
+*.swp
+*.swo
+
+# -----------------------------
+# Project Specific
+# -----------------------------
+# Compiled/static files (if later added)
+static/
+uploads/
+
+# Byte-compiled
+.python-version
